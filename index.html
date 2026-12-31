@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mind Circuit Future School</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8ff;
+    color: #333;
+}
+
+header {
+    background: #123c69;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    color: #ffda44;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffda44;
+}
+
+.hero {
+    min-height: 450px;
+    background:
+      linear-gradient(90deg, rgba(0,35,75,.85), rgba(0,35,75,.15)),
+      url('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600')
+      center/cover;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffb703;
+    color: #123c69;
+    padding: 14px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #123c69;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about {
+    background: white;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #087e8b;
+    margin: 18px 0 10px;
+}
+
+.card p {
+    padding: 0 15px;
+}
+
+.courses {
+    background: #e4f5ff;
+}
+
+.teachers {
+    background: #fff4dc;
+}
+
+.admission {
+    background: #d9f8e5;
+}
+
+.contact {
+    background: #e8e5ff;
+}
+
+footer {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mind Circuit Future School</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#admission">Admission</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h2>Welcome to Mind Circuit Future School</h2>
+        <p>Learn Today, Lead Tomorrow!</p>
+        <a class="btn" href="#admission">Join Our School</a>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <h2>About Our School</h2>
+    <p>We provide quality education, experienced teachers,
+    modern classrooms and a friendly learning environment
+    for every student.</p>
+</section>
+
+<section class="courses" id="courses">
+    <h2>Our Courses</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700" alt="Students learning">
+            <h3>Primary Education</h3>
+            <p>Building strong foundations for young learners.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=700" alt="Students in classroom">
+            <h3>High School</h3>
+            <p>Developing knowledge, confidence and skills.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=700" alt="Students studying together">
+            <h3>Computer Education</h3>
+            <p>Preparing students for the digital future.</p>
+        </div>
+    </div>
+</section>
+
+<section class="teachers" id="teachers">
+    <h2>Our Learning Environment</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=700" alt="Teacher and students">
+            <h3>Expert Teachers</h3>
+            <p>Dedicated teachers who inspire students.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700" alt="Classroom">
+            <h3>Modern Classrooms</h3>
+            <p>A positive environment for learning.</p>
+        </div>
+    </div>
+</section>
+
+<section class="admission" id="admission">
+    <h2>Admissions Open!</h2>
+    <p>Give your child the opportunity to build a bright future.</p>
+    <br>
+    <a class="btn" href="#contact">Contact Us</a>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@mindcircuitfutureschool.com</p>
+    <p>Phone: +91 739 662 7149</p>
+    <p>Address: Hyderabad,Behind MindSpace, Telangana, India</p>
+</section>
+
+<footer>
+    <p>Copyright &copy; 2027 Mind Ciruit Future School.
+    All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
